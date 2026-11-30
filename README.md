@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Kunaal Dhawan
 
-<!--
-**Kunaal14/Kunaal14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the founder of [TIGEST](https://www.tigest.club). We book qualified B2B sales meetings with buyers in the US and UAE for B2B SaaS, AI and IT services companies, using cold email and LinkedIn outreach.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Outbound that ends in booked meetings, not just sent emails
+- Cold email and LinkedIn systems for B2B SaaS, AI and IT services teams
+- SEO and AI search visibility, so buyers find companies when they ask ChatGPT or Google
+
+## Find me
+
+- Website: [tigest.club](https://www.tigest.club)
+- About me: [tigest.club/kunaal-dhawan](https://www.tigest.club/kunaal-dhawan)
+- Book a call: [cal.com/kunaal/call-30-minute](https://cal.com/kunaal/call-30-minute)
